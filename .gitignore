@@ -1,0 +1,4 @@
+shadowenv/
+__pycache__/
+*.pyd
+*.dll
